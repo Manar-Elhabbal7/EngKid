@@ -10,14 +10,15 @@ into a cauldron. Children who can't read yet can follow along by sound and
 pictures alone.
 
 - **Live app:** https://engkid.vercel.app/ 
-- **🎬 Demo video:** : https://youtu.be/gV1sEzrnkiU
+- **🎬 Demo video:** : [Youtube Link](https://youtu.be/6ODFs5RBwm8)
 - **Android APK:** [Link](https://github.com/Manar-Elhabbal7/EngKid/releases/download/v1.0.0/app-release.apk)
 ---
 
 ## Web Demo
 
 
-https://github.com/user-attachments/assets/8cb41fb9-7d03-4162-86de-9eb925fef154
+https://github.com/user-attachments/assets/123ae29e-148f-4363-abb0-5ab95e3fcc2f
+
 
 
 ## App Demo
