@@ -148,4 +148,4 @@ splash music starts once you interact with the page.
 
 ##  License
 
-Code: [MIT](LICENSE). Third-party assets keep the licenses listed in Credits.
+ [MIT](LICENSE)
