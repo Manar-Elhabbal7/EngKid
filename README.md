@@ -29,6 +29,12 @@ https://github.com/user-attachments/assets/e4dc9c91-c89f-4525-b614-60586d5fc778
 
 ---
 
+> [!NOTE]
+> The voice-over and background music used in the web demo video were generated with Manus AI. The audio was created from original prompts for this project and was not copied from or sampled from any third-party copyrighted work. According to Manus's official licensing information, generated music is royalty-free and may be used in YouTube and commercial projects.
+
+
+---
+
 ## The five lessons
 
 Each lesson opens once the one before it is finished.
